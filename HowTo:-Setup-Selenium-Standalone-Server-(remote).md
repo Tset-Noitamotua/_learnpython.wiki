@@ -1,5 +1,5 @@
 #Why should one want to set up a Selenium Server?
-By using a Selenium Server on a remote or virtual machine you avoid start up a browser and run test on your local machine so you can continue working local while test execution is taking place. More over you easily can integrate test execution into Continuous Integration (CI) with e.g. Jenkins. For more details about Selenium Server go to dedicated SeleniumHQ Github [page[3]](https://github.com/SeleniumHQ/selenium/wiki/Grid2).
+By using a Selenium Server on a remote or virtual machine you avoid start up a browser and run test on your local machine so you can continue working local while test execution is taking place remotely. More over you easily can integrate test execution into Continuous Integration (CI) with e.g. Jenkins. For more details about Selenium Server go to dedicated SeleniumHQ Github [page[3]](https://github.com/SeleniumHQ/selenium/wiki/Grid2).
 
 #Prerequisites
 - Virtual Machine (VM) or remote desktop machine (RD) with Java (JRE) and Google Chrome browser installed
