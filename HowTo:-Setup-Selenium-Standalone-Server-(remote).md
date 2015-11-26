@@ -3,7 +3,7 @@ By using a Selenium Server on a remote or virtual machine you avoid start up a b
 
 #Prerequisites
 - Virtual Machine (VM) or remote desktop machine (RD) with Java (JRE) and Google Chrome browser installed
-- `Selenium Server Standalone JAR`[[1]](http://www.seleniumhq.org/download)
+- `Selenium Server Standalone JAR`['[1]'](http://www.seleniumhq.org/download)
 - [ChromeDriver[2]](https://sites.google.com/a/chromium.org/chromedriver/downloads) to enable Selenium to drive Google Chrome 
 - [optional] Webdriver for additional browsers (IE, PhantomJS, etc.) if you want to use more than just Firefox or Chrome
 - Python + Robot Framework + Selenium2Library installed on your local machine
