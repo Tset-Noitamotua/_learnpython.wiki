@@ -14,11 +14,12 @@ Follow exactly this steps to get a Selenium Server up and running:
 2. Open command line tool of your choice e.g. `CMD` and `CD` into the folder where you placed the JAR and run
 ```shell
 java -jar selenium-server-standalone.jar -role hub
-``` to start a Selenium hub which will manage our nodes (for details go [here](https://github.com/SeleniumHQ/selenium/wiki/Grid2)). Your should see some output like in picture_1.
+```
+to start a Selenium hub which will manage our nodes (for details go [here](https://github.com/SeleniumHQ/selenium/wiki/Grid2)). Your should see some output like in picture_1.
 
 picture_1
 
-3. Open another CMD window and CD again into the folder where the JAR is located and run java -jar selenium-server-standalone.jar -role node -hub http://localhost:4444/grid/register to start a node which our test will be executed on later. You should see some output like in picture_2.
+3. Open another CMD window and `CD` again into the folder where the JAR is located and run `java -jar selenium-server-standalone.jar -role node -hub http://localhost:4444/grid/register` to start a node which our test will be executed on later. You should see some output like in picture_2.
 
 picture_2
 
