@@ -11,7 +11,8 @@ By using a Selenium Server on a remote or virtual machine you avoid start up a b
 #Set Up Steps
 Follow exactly this steps to get a Selenium Server up and running:
 
-1. Log on to your VM or RD and download Selenium Server Standalone JAR [here[1]](http://www.seleniumhq.org/download). Place it in a folder where you can quickly find it e.g. `C:\SeleniumServer`
+1. Log on to your VM or RD and download Selenium Server Standalone JAR [here[1]](http://www.seleniumhq.org/download).
+Place it in a folder where you can quickly find it e.g. `C:\SeleniumServer`
 2. Open command line tool of your choice e.g. `CMD` and `CD` into the folder where you placed the JAR and run
 `java -jar selenium-server-standalone.jar -role hub`
 to start a Selenium hub which will manage our nodes (for details go [here](https://github.com/SeleniumHQ/selenium/wiki/Grid2)). Your should see some output like this:
