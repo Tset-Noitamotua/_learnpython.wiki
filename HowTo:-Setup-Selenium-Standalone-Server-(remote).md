@@ -1,14 +1,20 @@
-# Why should one want to set up a Selenium Server?
-By using a Selenium Server on a remote or virtual machine, you avoid start up a browser and run tests on your local machine so you can continue working local while test execution is taking place remotely. Moreover, you easily can integrate test execution into Continuous Integration (CI) with e.g. Jenkins. For more details about Selenium Server go to dedicated SeleniumHQ Github [page[3]](https://github.com/SeleniumHQ/selenium/wiki/Grid2).
+# Why should you want to set up a Remote Selenium Server?
+>By using a Selenium Server on a remote or virtual machine, you avoid start up a browser and run tests on your local machine so you can continue working local while test execution is taking place remotely. Moreover, you easily can integrate test execution into Continuous Integration (CI) with e.g. Jenkins. *For more details about Selenium Server go to dedicated SeleniumHQ Github [page[3]](https://github.com/SeleniumHQ/selenium/wiki/Grid2)*.
 
-# Prerequisites
+# Table of Content
+- [1. Prerequisites](#1-prerequisites)
+- [2. Set Up Steps](#2-set-up-steps)
+- [3. Usage](#3-usage)
+- [4. References](#4-references)
+
+# 1. Prerequisites
 - Virtual Machine (VM) or remote desktop machine (RD) with Java (JRE) and Google Chrome browser installed
 - Selenium Server Standalone [JAR[1]](http://www.seleniumhq.org/download)
 - [ChromeDriver[2]](https://sites.google.com/a/chromium.org/chromedriver/downloads) to enable Selenium to drive Google Chrome 
 - [optional] Webdriver for additional browsers (IE, PhantomJS, etc.) if you want to use more than just Firefox or Chrome
 - Python + Robot Framework + Selenium2Library installed on your local machine
 
-#Set Up Steps
+# 2. Set Up Steps
 Follow exactly this steps to get a Selenium Server up and running:
 
 1. Log on to your VM or RD and download Selenium Server Standalone JAR [HERE[1]](http://www.seleniumhq.org/download).
@@ -36,7 +42,7 @@ to start a node which our test will be executed on later. You should see some ou
 
 
 
-#Usage
+# 3. Usage
 Make `simpletest.robot` file with this content:
 
 ```robot
@@ -68,7 +74,7 @@ On CMD or shell `CD` into the folder where `simpletest.robot` is placed and run:
 
 `pybot simpletest.robot` to execute this little test. Notice how a Chrome browser is startet on your VM or RD and the test is executed there.
 
-#References
+# 4. References
 [1] http://www.seleniumhq.org/download
 
 [2] https://sites.google.com/a/chromium.org/chromedriver/downloads
