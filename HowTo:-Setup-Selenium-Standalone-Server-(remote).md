@@ -16,18 +16,23 @@ Place it in a folder where you can quickly find it e.g. `C:\SeleniumServer`
 2. Open command line tool of your choice e.g. `CMD` and `CD` into the folder where you placed the JAR and run
 `java -jar selenium-server-standalone.jar -role hub`
 to start a Selenium hub which will manage our nodes (for details go [here](https://github.com/SeleniumHQ/selenium/wiki/Grid2)). Your should see some output like this:
-![picture_1](https://github.com/Tset-Noitamotua/_learnpython/blob/master/picture_1.png)
+
+  ![picture_1](https://github.com/Tset-Noitamotua/_learnpython/blob/master/picture_1.png)
 
 3. Open another CMD window and `CD` again into the folder where the JAR is located and run
 `java -jar selenium-server-standalone.jar -role node -hub http://localhost:4444/grid/register`
 to start a node which our test will be executed on later. You should see some output like this:
-![picture_2](https://www.dropbox.com/s/0csopy7crvt2omr/picture_2.png?dl=0)
+
+   ![picture_2](https://github.com/Tset-Noitamotua/_learnpython/blob/master/picture_2.png)
 
 4. That´s it. Selenium Server is up and running.
 5. Now let´s check if we have done everything right. In a browser on your local machine go to `http://hostname:4444/grid` where 'hostname' is the name of your VM or RD. You should see something like that:
-![picture_3](https://www.dropbox.com/s/ku2tiemspmb3jgu/picture_3.png?dl=0)
-When you click on link `view config` you should see this:
-![picture_4](https://www.dropbox.com/s/33fasytf5dyaod5/picture_4.png?dl=0)
+
+   ![picture_3](https://github.com/Tset-Noitamotua/_learnpython/blob/master/picture_3.png)
+
+  When you click on link `view config` you should see this:
+
+   ![picture_4](https://github.com/Tset-Noitamotua/_learnpython/blob/master/picture_4.png)
 
 
 
