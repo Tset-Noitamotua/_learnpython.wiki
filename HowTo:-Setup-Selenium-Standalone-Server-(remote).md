@@ -1,5 +1,5 @@
 #Why should one want to set up a Selenium Server?
-By using a Selenium Server on a remote or virtual machine you avoid start up a browser and run test on your local machine so you can continue working local while test execution is taking place remotely. More over you easily can integrate test execution into Continuous Integration (CI) with e.g. Jenkins. For more details about Selenium Server go to dedicated SeleniumHQ Github [page[3]](https://github.com/SeleniumHQ/selenium/wiki/Grid2).
+By using a Selenium Server on a remote or virtual machine, you avoid start up a browser and run tests on your local machine so you can continue working local while test execution is taking place remotely. Moreover, you easily can integrate test execution into Continuous Integration (CI) with e.g. Jenkins. For more details about Selenium Server go to dedicated SeleniumHQ Github [page[3]](https://github.com/SeleniumHQ/selenium/wiki/Grid2).
 
 #Prerequisites
 - Virtual Machine (VM) or remote desktop machine (RD) with Java (JRE) and Google Chrome browser installed
@@ -16,7 +16,7 @@ Place it in a folder where you can quickly find it e.g. `C:\SeleniumServer`
 2. Open command line tool of your choice e.g. `CMD` and `CD` into the folder where you placed the JAR and run
 `java -jar selenium-server-standalone.jar -role hub`
 to start a Selenium hub which will manage our nodes (for details go [here](https://github.com/SeleniumHQ/selenium/wiki/Grid2)). Your should see some output like this:
-![picture_1](https://www.dropbox.com/s/73g1vi1gn9whs3f/picture_1.png?dl=0)
+![picture_1](_learnpython/picture_1.png)
 
 3. Open another CMD window and `CD` again into the folder where the JAR is located and run
 `java -jar selenium-server-standalone.jar -role node -hub http://localhost:4444/grid/register`
@@ -24,7 +24,7 @@ to start a node which our test will be executed on later. You should see some ou
 ![picture_2](https://www.dropbox.com/s/0csopy7crvt2omr/picture_2.png?dl=0)
 
 4. That´s it. Selenium Server is up and running.
-5. Now let´s check if we have done everything right. In a browser on your local machine goto `http://hostname:4444/grid` where 'hostname' is the name of your VM or RD. You should see something like that:
+5. Now let´s check if we have done everything right. In a browser on your local machine go to `http://hostname:4444/grid` where 'hostname' is the name of your VM or RD. You should see something like that:
 ![picture_3](https://www.dropbox.com/s/ku2tiemspmb3jgu/picture_3.png?dl=0)
 When you click on link `view config` you should see this:
 ![picture_4](https://www.dropbox.com/s/33fasytf5dyaod5/picture_4.png?dl=0)
@@ -69,4 +69,3 @@ On CMD or shell `CD` into the folder where `simpletest.robot` is placed and run:
 [2] https://sites.google.com/a/chromium.org/chromedriver/downloads
 
 [3] https://github.com/SeleniumHQ/selenium/wiki/Grid2
-
