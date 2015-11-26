@@ -16,7 +16,7 @@ Place it in a folder where you can quickly find it e.g. `C:\SeleniumServer`
 2. Open command line tool of your choice e.g. `CMD` and `CD` into the folder where you placed the JAR and run
 `java -jar selenium-server-standalone.jar -role hub`
 to start a Selenium hub which will manage our nodes (for details go [here](https://github.com/SeleniumHQ/selenium/wiki/Grid2)). Your should see some output like this:
-![picture_1](_learnpython/picture_1.png)
+![picture_1](https://github.com/Tset-Noitamotua/_learnpython/blob/master/picture_1.png)
 
 3. Open another CMD window and `CD` again into the folder where the JAR is located and run
 `java -jar selenium-server-standalone.jar -role node -hub http://localhost:4444/grid/register`
