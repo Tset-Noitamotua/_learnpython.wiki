@@ -59,7 +59,10 @@ In that file
 - change `HOSTNAME` to your current VM´s or RD´s hostname
 
 On CMD or shell `CD` into the folder where `simpletest.robot` is placed and run:
-`pybot simpletest.robot` to execute this little test. Notice how a Chrome browser is startet on your VM or RD and the test is executed there.
+
+`pybot simpletest.robot`
+
+to execute this little test. Notice how a Chrome browser is startet on your VM or RD and the test is executed there.
 
 #References
 [1] http://www.seleniumhq.org/download
